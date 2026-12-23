@@ -175,3 +175,9 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px}
 .hw-photo .cap .chip{background:#2a2600cc}
 .hw-photo .cap span.txt{font-size:14.5px;color:#eaeaea;font-weight:500}
 @media(max-width:600px){.hw-photo img{aspect-ratio:4/3}}
+
+
+/* Apple-style scroll-driven reveal for app screenshots */
+.scroll-phone img{will-change:transform,opacity;backface-visibility:hidden}
+body.sp .scroll-phone img{opacity:0}
+@media(prefers-reduced-motion:reduce){body.sp .scroll-phone img{opacity:1!important;transform:none!important}}
