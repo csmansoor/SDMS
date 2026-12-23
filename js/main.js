@@ -12,7 +12,10 @@ document.querySelectorAll('[data-count]').forEach(el=>cu.observe(el));
 
 // mobile menu
 const burger=document.querySelector('.burger'),links=document.querySelector('.nav-links');
-if(burger){burger.addEventListener('click',()=>{const v=getComputedStyle(links).display==='none';links.style.cssText=v?'display:flex;position:absolute;top:72px;left:0;right:0;flex-direction:column;background:#0b0b0b;padding:20px 24px;border-bottom:1px solid var(--line);gap:18px':'';});}
+if(burger){
+  burger.addEventListener('click',()=>links.classList.toggle('open'));
+  links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+}
 
 // Apple-style scroll-driven reveal for app screenshots
 (function(){
