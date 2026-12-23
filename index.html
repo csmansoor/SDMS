@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smart Dispenser Monitoring System</title>
+<meta name="description" content="SDMS — an IoT + mobile platform that puts every kilogram of your CNG station under your control.">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="css/styles.css">
+</head><body>
+
+<header class="nav" id="nav"><div class="wrap nav-in">
+  <a class="brand" href="#top"><img src="assets/logo.png" alt="SDMS"><span>SDMS<small>Smart Dispenser Monitoring</small></span></a>
+  <nav class="nav-links"><a href="#how">How it works</a><a href="#hardware">Hardware</a><a href="#app">The app</a></nav>
+  <a href="#app" class="btn btn-primary nav-cta">See the app</a>
+  <div class="burger"><span></span><span></span><span></span></div>
+</div></header>
+
+<a id="top"></a>
+<section class="hero">
+  <div class="hero-bg"></div><div class="hero-grid-lines"></div>
+  <div class="wrap hero-inner">
+    <img class="hero-logo float reveal zoom" src="assets/logo.png" alt="SDMS logo">
+    <span class="eyebrow reveal" data-d="1">⛽ IoT-powered station monitoring</span>
+    <h1 class="reveal" data-d="2">Every kilogram,<br><span class="lime">under your control.</span></h1>
+    <p class="lead reveal" data-d="3">SDMS turns your CNG station into a connected, real-time operation. Sensors on the dispenser, a dashboard in your pocket — track gas, shifts, cash and profit from anywhere.</p>
+    <div class="hero-cta reveal" data-d="4"><a href="#app" class="btn btn-primary">See the app <span class="arw">→</span></a><a href="#how" class="btn btn-ghost">How it works</a></div>
+    <div class="hero-urdu reveal" data-d="4">“har kilogram ab aap ke control mein”</div>
+  </div>
+  <div class="scroll-ind"><div class="m"></div><span>Scroll</span></div>
+</section>
+
+<section class="stats"><div class="wrap stats-in">
+  <div class="stat reveal"><b data-count="100" data-suffix="%">0%</b><span>digital records</span></div>
+  <div class="stat reveal" data-d="1"><b>24/7</b><span>real-time monitoring</span></div>
+  <div class="stat reveal" data-d="2"><b data-count="2">0</b><span>shifts reconciled daily</span></div>
+  <div class="stat reveal" data-d="3"><b data-count="9">0</b><span>expense categories tracked</span></div>
+</div></section>
+
+<section class="pad" id="how"><div class="wrap">
+  <div class="sec-head reveal"><span class="eyebrow">How it works</span>
+    <h2 class="h-sec">From the forecourt<br>to your phone — automatically.</h2>
+    <p class="lead">The app runs today on manual meter entry. Next, SDMS closes the loop with hardware on the dispenser itself, so readings arrive on their own.</p></div>
+  <div class="steps"><div class="step reveal" data-d="1"><div class="num">1</div><h3>Sense</h3><p>Sensors and an ESP32 at each nozzle capture flow, pressure, temperature and meter readings straight from the dispenser.</p></div><div class="step reveal" data-d="2"><div class="num">2</div><h3>Transmit</h3><p>The ESP32 streams those readings over Wi-Fi in real time — no manual meter walks, no paper logs.</p></div><div class="step reveal" data-d="3"><div class="num">3</div><h3>Process</h3><p>Readings become live sales, shift and profit data, stored against your station and dispensers.</p></div><div class="step reveal" data-d="4"><div class="num">4</div><h3>Monitor</h3><p>You watch it all unfold in the mobile app — sales, cash, expenses and profit, from anywhere.</p></div></div>
+</div></section>
+
+<section class="pad hw" id="hardware"><div class="wrap">
+  <div class="sec-head reveal"><span class="chip"><span class="dot"></span>IoT phase — in development</span>
+    <h2 class="h-sec" style="margin-top:18px">The hardware behind the readings.</h2>
+    <p class="lead">An ESP32 and a small set of sensors on each dispenser do the measuring, so the numbers in the app are the numbers at the pump.</p></div>
+  <div class="hw-grid"><div class="hw-card reveal" data-d="1"><div class="ic">🧠</div><h3>ESP32 controller</h3><p>A Wi-Fi microcontroller mounted at each dispenser reads the pump output and pushes it to the cloud in real time.</p></div><div class="hw-card reveal" data-d="2"><div class="ic">🌊</div><h3>Flow sensor</h3><p>Measures gas dispensed per nozzle to the kilogram — the same number your customer is billed for.</p></div><div class="hw-card reveal" data-d="3"><div class="ic">🎚️</div><h3>Pressure & temperature</h3><p>Line pressure and temperature probes keep an eye on safety and dispensing conditions around the clock.</p></div></div>
+</div></section>
+
+<section class="pad" id="app"><div class="wrap">
+  <div class="sec-head reveal" style="max-width:760px"><span class="eyebrow">The app</span>
+    <h2 class="h-sec">What the station looks like<br>in your hand.</h2>
+    <p class="lead">A focused set of screens that cover the whole daily cycle — reading gas, closing shifts, logging costs and seeing profit.</p></div>
+  <div class="show-row "><div class="show-text reveal left"><span class="tag">Daily operations</span><h3>Gas Reading — your command center</h3><p>Live kilogram readings for every dispenser and nozzle. See total gas sold this month, today's volume and the current PKR/kg rate at a glance, with a breakdown of today's sale and revenue.</p><ul><li><span class="tick">▸</span><span>Per-nozzle live meter readings in kg</span></li><li><span class="tick">▸</span><span>Month-to-date and today's totals</span></li><li><span class="tick">▸</span><span>Editable gas rate (PKR per kg)</span></li><li><span class="tick">▸</span><span>Toggle today's vs. previous readings</span></li></ul></div><div class="show-phone reveal zoom"><div class="ph-glow"></div><img src="assets/gas-reading.jpg" alt="Gas Reading — your command center" loading="lazy"></div></div>
+<div class="show-row rev"><div class="show-phone reveal zoom"><div class="ph-glow"></div><img src="assets/shift.jpg" alt="Shift Reconciliation — nothing walks off" loading="lazy"></div><div class="show-text reveal right"><span class="tag">Cash control</span><h3>Shift Reconciliation — nothing walks off</h3><p>Twelve-hour morning and evening shifts, reconciled to the kilogram. Opening and closing meters auto-fill from the live station total, expected revenue is calculated, and the cash collected is matched against it.</p><ul><li><span class="tick">▸</span><span>Morning / evening shift tracking</span></li><li><span class="tick">▸</span><span>Auto-fill from the live station meter</span></li><li><span class="tick">▸</span><span>Expected vs. actual cash, matched automatically</span></li><li><span class="tick">▸</span><span>Discrepancy flagged instantly</span></li></ul></div></div>
+<div class="show-row "><div class="show-text reveal left"><span class="tag">Profit & loss</span><h3>Balance Sheet — profit in one tap</h3><p>A full monthly profit & loss, built automatically from sales and expenses. Net profit, gas sold, revenue and total expenses in a single view — then download, print or share a clean PDF report.</p><ul><li><span class="tick">▸</span><span>Automatic monthly P&L (Revenue − Expenses)</span></li><li><span class="tick">▸</span><span>Complete sales & revenue breakdown</span></li><li><span class="tick">▸</span><span>Month-by-month navigation</span></li><li><span class="tick">▸</span><span>Export to PDF, print or share</span></li></ul></div><div class="show-phone reveal zoom"><div class="ph-glow"></div><img src="assets/balance.jpg" alt="Balance Sheet — profit in one tap" loading="lazy"></div></div>
+<div class="show-row rev"><div class="show-phone reveal zoom"><div class="ph-glow"></div><img src="assets/expenses.jpg" alt="Monthly Expenses — every rupee tracked" loading="lazy"></div><div class="show-text reveal right"><span class="tag">Running costs</span><h3>Monthly Expenses — every rupee tracked</h3><p>Log every running cost by category — electricity, SUI gas, telephone, diesel, free gas, salaries and more. Record current or past months and keep a clean history that feeds your profit.</p><ul><li><span class="tick">▸</span><span>Nine expense categories built in</span></li><li><span class="tick">▸</span><span>Current and previous-month logging</span></li><li><span class="tick">▸</span><span>One-tap category entry</span></li><li><span class="tick">▸</span><span>Flows into the balance sheet</span></li></ul></div></div>
+<div class="show-row "><div class="show-text reveal left"><span class="tag">Trends</span><h3>Sales Calendar — the month at a glance</h3><p>A heatmap of performance across the whole month. Every day shows kilograms sold and rupees earned, with running monthly totals on top, so strong and slow days jump straight out.</p><ul><li><span class="tick">▸</span><span>Daily kg sold and PKR earned</span></li><li><span class="tick">▸</span><span>Monthly totals on top</span></li><li><span class="tick">▸</span><span>Colour-coded performance view</span></li><li><span class="tick">▸</span><span>Browse any month</span></li></ul></div><div class="show-phone reveal zoom"><div class="ph-glow"></div><img src="assets/calendar.jpg" alt="Sales Calendar — the month at a glance" loading="lazy"></div></div>
+<div class="show-row rev"><div class="show-phone reveal zoom"><div class="ph-glow"></div><img src="assets/settings.jpg" alt="Settings — the whole station, controlled" loading="lazy"></div><div class="show-text reveal right"><span class="tag">Configuration</span><h3>Settings — the whole station, controlled</h3><p>Manage the station manager profile, toggle notifications and sound alerts, set CNG pricing and shift schedules, and switch to dark mode. Pressure and temperature alerts are wired for the incoming IoT sensors.</p><ul><li><span class="tick">▸</span><span>Profile, notifications & sound alerts</span></li><li><span class="tick">▸</span><span>Set CNG price and shift schedule</span></li><li><span class="tick">▸</span><span>Dark mode built in</span></li><li><span class="tick">▸</span><span>Pressure & temperature alerts ready for IoT</span></li></ul></div></div>
+
+</div></section>
+
+<section class="pad feats" id="features"><div class="wrap">
+  <div class="sec-head reveal"><span class="eyebrow">Everything inside</span>
+    <h2 class="h-sec">Eight screens. One station, handled.</h2></div>
+  <div class="fgrid"><div class="feat reveal" data-d="1"><div class="ic">📊</div><h3>Dashboard</h3><p>A clean overview with quick jumps into gas reading and the balance sheet.</p></div><div class="feat reveal" data-d="2"><div class="ic">⛽</div><h3>Gas Reading</h3><p>Live per-nozzle kg readings, totals and the current rate.</p></div><div class="feat reveal" data-d="3"><div class="ic">🔄</div><h3>Shift Reconciliation</h3><p>Morning/evening cash matched to meter readings.</p></div><div class="feat reveal" data-d="4"><div class="ic">💸</div><h3>Monthly Expenses</h3><p>Nine cost categories, logged by month.</p></div><div class="feat reveal" data-d="1"><div class="ic">📈</div><h3>Balance Sheet</h3><p>Auto P&L with one-tap PDF export.</p></div><div class="feat reveal" data-d="2"><div class="ic">📅</div><h3>Sales Calendar</h3><p>A month-at-a-glance sales heatmap.</p></div><div class="feat reveal" data-d="3"><div class="ic">🔧</div><h3>System Status</h3><p>Dispenser and nozzle health — ready for live IoT data.</p></div><div class="feat reveal" data-d="4"><div class="ic">🌙</div><h3>Dark Mode</h3><p>A full dark theme and per-station settings.</p></div></div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="foot">
+    <div style="max-width:340px">
+      <a class="brand" href="#top"><img src="assets/logo.png" alt="SDMS"><span>SDMS<small>Smart Dispenser Monitoring</small></span></a>
+      <p>An IoT and mobile platform for modern CNG and petrol stations — built to put every kilogram under your control.</p>
+    </div>
+    <div class="foot-links">
+      <div class="foot-col"><h4>Product</h4><a href="#how">How it works</a><a href="#hardware">Hardware</a><a href="#app">The app</a><a href="#features">Features</a></div>
+      <div class="foot-col"><h4>Company</h4><a href="https://github.com/csmansoor/SDMS">GitHub</a></div>
+    </div>
+  </div>
+  <div class="foot-bottom"><span>© 2026 Smart Dispenser Monitoring System</span><span>har kilogram ab aap ke control mein</span></div>
+</div></footer>
+<script src="js/main.js"></script>
+</body></html>
